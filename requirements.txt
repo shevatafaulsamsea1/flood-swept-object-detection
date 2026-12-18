@@ -1,0 +1,13 @@
+numpy
+pandas
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+scipy
+ultralytics
+torch
+torchvision
+tqdm
+PyYAML
+jupyter
