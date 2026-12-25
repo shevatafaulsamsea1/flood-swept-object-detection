@@ -1,27 +1,25 @@
-# Python
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-.venv/
-venv/
-
-# Environment and secrets
-.env
-.env.*
-!.env.example
-
-# Data and large files
-data/raw/
-data/processed/
+raw_videos/
+trimmed_raw/
+clips_15fps/
+dup_preview/
+dup_trimmed_preview/
+batch_2_part1/
+1/
+cvat_merged_batches/
 *.mp4
-*.avi
 *.mov
+*.avi
 *.mkv
+*.zip
 *.pt
 *.pth
 *.onnx
-
-# OS and editor
+*_backup.xlsx
+~$*.xlsx
 .DS_Store
-.vscode/
-.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
