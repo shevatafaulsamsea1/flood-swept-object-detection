@@ -1,0 +1,44 @@
+﻿[
+  {
+    "name": "person",
+    "color": "#ff3b30",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "state",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "stationary",
+        "values": ["swept", "stationary", "self_propelled", "uncertain"]
+      }
+    ]
+  },
+  {
+    "name": "vehicle",
+    "color": "#007aff",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "state",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "stationary",
+        "values": ["swept", "stationary", "self_propelled", "uncertain"]
+      }
+    ]
+  },
+  {
+    "name": "floating_object",
+    "color": "#ffcc00",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "state",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "swept",
+        "values": ["swept", "stationary", "self_propelled", "uncertain"]
+      }
+    ]
+  }
+]
